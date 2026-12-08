@@ -167,6 +167,19 @@
     border:1px solid var(--line);
     background:#fff;
   }
+  .log-gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    align-items:flex-start;
+    margin-bottom:1rem;
+  }
+  .log-gallery figure{ margin:0; }
+  .log-gallery img{
+    width:auto;
+    max-width:100%;
+    max-height:460px;
+  }
   @media (max-width:700px){
     .log-entry{ grid-template-columns:1fr; gap:0.5rem; }
   }
@@ -313,6 +326,23 @@
     </li>
     <li class="log-entry">
       <p class="log-date">Nov 8</p>
+      <div class="log-body">
+        <div class="log-gallery">
+          <figure>
+            <img src="SolidWorksModel1.png" alt="SolidWorks model with the cover lifted off the base, showing the electronics inside the base and the arched frame holding the camera tube and blue motor.">
+          </figure>
+          <figure>
+            <img src="SolidWorksModel2.png" alt="SolidWorks drawing views of the device: top, front and side views showing the internal components, plus an isometric view.">
+          </figure>
+          <figure>
+            <img src="SolidWorksModel3.jpeg" alt="Exploded SolidWorks view of the device showing the camera tube, mount, arched frame, blue motor, cover plate, electronics and base.">
+          </figure>
+        </div>
+        <p>Made a SolidWorks model of the device.</p>
+      </div>
+    </li>
+    <li class="log-entry">
+      <p class="log-date">Nov 9</p>
       <div class="log-body">
         <figure>
           <img src="Calc1.png" alt="Preliminary calculations, page 1.">
